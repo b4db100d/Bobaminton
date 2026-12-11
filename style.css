@@ -322,6 +322,15 @@ img {
   box-shadow: 0 4px 20px rgba(126, 190, 197, 0.3);
 }
 
+.btn[aria-disabled="true"],
+.btn[aria-disabled="true"]:hover {
+  cursor: default;
+  background: transparent;
+  color: #7EBEC5;
+  box-shadow: none;
+  opacity: 0.7;
+}
+
 /* === Merchandise Section === */
 .merch-section {
   padding: 80px 30px;
