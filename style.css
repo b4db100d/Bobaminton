@@ -247,6 +247,12 @@ img {
   font-size: 0.95rem;
 }
 
+.event-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .event-link-text {
   display: block;
   text-align: center;
